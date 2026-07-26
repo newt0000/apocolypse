@@ -1,0 +1,36 @@
+name: apocolypse
+version: 'RC-6.1'
+main: com.canvaswrite.ycs.apocolypse.Apocolypse
+api-version: '1.20'
+author: Newt_00
+logger-prefix: "[Apocolypse]"
+prefix: "[Apocolypse]"
+commands:
+  removeinsanity:
+    permission: apoc.admin
+    usage: §6Usage §e/resetinsanity §d<player>
+  setinsanity:
+    permission: apocolypse.admin
+    usage: §6Usage §e/setinsanity §d<player> §b<betwen 0.0 and 1.0>
+  setapocdata:
+    permission: apocolypse.admin
+    usage: §6Usage §e/setapocdata §d<player> §b<key> §a<value>
+  getapocdata:
+    permission: apocolypse.admin
+    usage: §6Usage §e/getapocdata §d<player> §b<key>
+  giveinsanity:
+    permission: apocolypse.admin
+    usage: §6Usage §e/giveinsanity §d<player>
+  checkinsanity:
+    permission: apocolypse.admin
+    usage: §6Usage §e/checkinsanity §d<player>
+  apoc-reload:
+    permission: apocolypse.admin
+    usage: §6Usage §e/apoc-reload
+  prep-disable:
+    permission: dev
+  prep-enable:
+    permission: dev
+  textdisp:
+    permission: dev
+    usage: /textdisp <nospace text> <time> <scale>

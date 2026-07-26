@@ -1,0 +1,92 @@
+#################################
+# Newts Apocalypse              #
+# yes the plugin name is a typo #
+#################################
+#world name where plugin will take action
+world: world
+#rng range
+min: 1
+max: 1000
+#range to sheck if rng is between to try spawn
+range1: 20
+range2: 40
+#minimum light level required to spawn (4 is minimum ambient light the night will reach)
+minLight: 6
+#radius distance around player to try to spawn in
+spawnRange: 100
+#range of how many to spawn each time
+maxSpawn: 150
+minSpawn: 15
+#time in between each try spawn (seconds)
+interval: 5
+#entity type to spawn (keep zombie for effective use)
+entity: ZOMBIE
+#amount to add to insanity per zombie kill
+insanity_add: 0.01
+#amount to decrease insanity while not killing zombies every 1 second
+recovery_rate: 0.001
+#set the follow range of all zombies in target world
+follow_range: 150
+#radius zombies will glow in on ringing a bell
+glow_radius: 60
+#duration glow will last in ticks (20 is 1 second)
+glow_duration: 300
+#color of zombie to glow as
+glow_color: RED
+#text to display above a bell on place in target world
+bell_text: Show %s's
+#color of the bossbar for insanity, can be: PINK PURPLE BLUE GREEN RED WHITE YELLOW
+bar_color: PURPLE
+#name the sanity juice item will retain on crafting
+juice: "&bSanity Juice"
+#item to put on top of and bellow a wter bucket to craft sanity juice
+juiceItem: DIAMOND
+#the amount of sanity recovery upon consuming sanity juice
+juice_rate: 0.06
+#the color of the sanity juice potion can only be one of the following (if not set will default to red);
+#AQUA
+#BLACK
+#BLUE
+#FUCHSIA
+#GRAY
+#GREEN
+#LIME
+#MAROON
+#NAVY
+#OLIVE
+#ORANGE
+#PURPLE
+#RED
+#SILVER
+#TEAL
+#WHITE
+#YELLOW
+juice_color: RED
+#if return set to true upon player going to any world or dimension that is not the target world from the target world will have their hunger sated and health regenerated
+return: false
+#if true requires bucket to craft sanity juice if false will require water bottle
+bucket: true
+#the sound the bell will resonate upon ringing in target world to show zombies, refer to https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html for sound names to input here
+resonate: BLOCK_BELL_RESONATE
+#the pitch of the sound that will play on bell resonate
+pitch: 0
+#name of jerky
+jerky_name: "&6Jerky"
+#length of time in seconds a siegeStone will live
+siege_time: 120
+#rate of rng check to summon siege zombie during event (in ticks)
+siege_rate: 20
+#will siegeStone explode after event end
+explode: false
+#will siege zombies be struck by lightning and removed after siege end?
+strike: true
+#item siege zombies will drop
+drop: DIAMOND
+#chance of that item to drop
+drop_chance: 100
+#show helical particle string on siege mob spawn (may cause lag depending on resources of the host machine)
+helix: false
+#make it rain during siege event?
+weather: true
+#enable insanity?
+insanity: true
